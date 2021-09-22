@@ -1,5 +1,5 @@
 # Team Apple Juice - DUCS Planner - Product
-![TeamLogo](https://github.com/Developer-DUCS/DUCSPlanner/blob/main/applelogo_25.png)
+![TeamLogo](https://github.com/Developer-DUCS/DUCSPlanner/blob/main/Logos/RD%20Logos/Team%20Logos/applelogo_25.png)
 
 The Apple Juice, DUCS Planner, is a product to assist freshmen or first semester transfer students, with a 4-year plan. Drury students are required to complete a 4-year (2-year) Plan of study. Currently, there is limited access to the information necessary to create a plan beyond resources provided by individual departments. Likewise, there are frequent changes in program requirements due to staffing issues or changes in program requirements. This product seeks to give an easy way for students to create a 4-Year Plan.
  
