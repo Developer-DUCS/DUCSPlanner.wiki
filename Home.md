@@ -10,4 +10,4 @@ PlanIt is an application that allows Drury University students to create and uti
 
 ## System Architecture
 
-![System Architecture](https://github.com/Developer-DUCS/DUCSPlanner/blob/main/System%20Architecture.png)
+![System Architecture](https://github.com/Developer-DUCS/DUCSPlanner/blob/main/Logos/RD%20Logos/System%20Architecture%20(1).png)
