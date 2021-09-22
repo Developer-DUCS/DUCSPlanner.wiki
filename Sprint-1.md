@@ -18,3 +18,4 @@
 |Add user information to database|
 |Add functionality for a user to login|
 |Add password encryption|
+|Add functionality for a user to create an account|
