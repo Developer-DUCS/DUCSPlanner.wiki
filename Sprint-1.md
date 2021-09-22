@@ -15,6 +15,7 @@
 |Create Sql Database|
 |Create Student Page|
 |Create Advisor Page|
+|Create Admin Page|
 |Add user information to database|
 |Add functionality for a user to login|
 |Add password encryption|
