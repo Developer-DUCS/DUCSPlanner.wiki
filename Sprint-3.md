@@ -2,8 +2,8 @@
 -------------------------------------------------------------------------------------------------------------
 |Stories|Points|Descriptions|
 |---------------|--------|---------------------------------------------------------------------------------|
-|Application Deployment|5|As a developer I'd like to deploy my application for use of students, advisors and etc.|
-|List of Classes|5|As a student I want to be given a list of classes for a major I choose so I can see my major's requirements.|
+|Application Deployment|13|As a developer I'd like to deploy my application for use of students, advisors and etc.|
+|List of Classes|13|As a student I want to be given a list of classes for a major I choose so I can see my major's requirements.|
 
 # Sprint 3 Tasks
 -------------------------------------------------------------------------------------------------------------
