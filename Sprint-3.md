@@ -2,16 +2,14 @@
 -------------------------------------------------------------------------------------------------------------
 |Stories|Points|Descriptions|
 |---------------|--------|---------------------------------------------------------------------------------|
-|Obtain Account (Finish)|5|As a user (student, advisor, admin) I want to be able to obtain an account in order to use the application|
-|Database Construction|5|As a developer I want a database to use over the application as a whole which needs to be created|
+|Application Deployment|5|As a developer I'd like to deploy my application for use of students, advisors and etc.|
+|List of Classes|5|As a student I want to be given a list of classes for a major I choose so I can see my major's requirements.|
 
 # Sprint 3 Tasks
 -------------------------------------------------------------------------------------------------------------
 |Tasks|
 |--------------------|
-|Create Account creation UI|
-|Create Sql Database|
-|Add user information to database|
-|Add password encryption|
-|Add functionality for a user to create an account|
-|Test user creation and sign in|
+|Research application deployment|
+|Update Student Page to allow students to choose their majors, minors, and certificates|
+|Display a list of classes from the the students selected majors, minors and certificates|
+|Update course table to allow for selection of courses based on their inclusion in a major, minor, and/or certificate|
