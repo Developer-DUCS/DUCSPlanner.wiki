@@ -1,1 +1,1 @@
-![Database](https://github.com/Developer-DUCS/DUCSPlanner/blob/main/Logos/RD%20Logos/Team%20Logos/applelogo_25.png)
+![Database](https://github.com/Developer-DUCS/DUCSPlanner/blob/main/Logos/RD%20Logos/DatabaseDiagram.png)
