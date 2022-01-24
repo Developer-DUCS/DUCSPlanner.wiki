@@ -13,3 +13,8 @@
 |Update Student Page to allow students to choose their majors, minors, and certificates|
 |Display a list of classes from the the students selected majors, minors and certificates|
 |Update course table to allow for selection of courses based on their inclusion in a major, minor, and/or certificate|
+
+# Sprint 3 Database and Data
+----------------------------------------------------------------------------------------------------------------
+|Database|
+|-------------------------|
