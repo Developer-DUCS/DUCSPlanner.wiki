@@ -19,3 +19,5 @@
 |Database|
 |-------------------------|
 [Database V2] (https://github.com/Developer-DUCS/DUCSPlanner/blob/main/StudentCoursesTable.sql)
+|-------------------------|
+[Test Data for Database]
