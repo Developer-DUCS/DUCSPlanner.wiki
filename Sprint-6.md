@@ -1,7 +1,7 @@
 # Sprint 6 Stories
 -------------------------------------------------------------------------------------------------------------
 |Stories|Descriptions|
-|---------------|--------|---------------------------------------------------------------------------------|
+|---------------|---------------------------------------------------------------------------------|
 |Update Wiki|Updating wiki to include scripts and more information|
 |Reorganize Repository|Reorganizing the repository to include personal branches|
 
